@@ -1,3 +1,135 @@
+/* --- Journey Page Enhancements --- */
+.journey-hero {
+    background: linear-gradient(90deg, #f8fafc 60%, #e0e7ef 100%);
+    padding: 3rem 0 2rem 0;
+    margin-bottom: 2rem;
+    border-radius: 0 0 24px 24px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+}
+.journey-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #2d3748;
+    text-align: center;
+}
+.journey-intro {
+    font-size: 1.15rem;
+    color: #4a5568;
+    max-width: 700px;
+    margin: 0.5rem auto 0.5rem auto;
+    text-align: center;
+}
+
+.journey-timeline {
+    background: #f4f7fb;
+    padding: 2.5rem 0 2rem 0;
+}
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+}
+.timeline:before {
+    content: '';
+    position: absolute;
+    left: 24px;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: #cbd5e1;
+    border-radius: 2px;
+}
+.timeline-item {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    padding: 1.5rem 2rem 1.5rem 3.5rem;
+    position: relative;
+}
+.timeline-item:before {
+    content: '';
+    position: absolute;
+    left: 12px;
+    top: 2rem;
+    width: 20px;
+    height: 20px;
+    background: #4299e1;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 0 0 2px #cbd5e1;
+}
+.timeline-item h3 {
+    margin-top: 0;
+    color: #2563eb;
+    font-size: 1.35rem;
+    font-weight: 600;
+}
+.timeline-item ul {
+    margin: 0.5rem 0 0 1.2rem;
+    padding: 0 0 0 1.2rem;
+    color: #374151;
+}
+.timeline-item p {
+    color: #374151;
+    margin-bottom: 0.5rem;
+}
+
+.journey-projects {
+    background: #fff;
+    padding: 2.5rem 0 2rem 0;
+}
+.projects-content {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.08rem;
+    color: #374151;
+}
+.project-list {
+    margin: 1.2rem 0 1.2rem 1.5rem;
+    padding-left: 1.5rem;
+    color: #2563eb;
+}
+.project-list li {
+    margin-bottom: 0.7rem;
+    color: #2563eb;
+    font-weight: 500;
+}
+.project-list li strong {
+    color: #1e293b;
+    font-weight: 700;
+}
+
+.journey-reflection {
+    background: #f8fafc;
+    padding: 2rem 0 2.5rem 0;
+}
+.reflection-block {
+    background: #e0e7ef;
+    border-left: 6px solid #4299e1;
+    border-radius: 10px;
+    padding: 1.5rem 2rem;
+    max-width: 700px;
+    margin: 0 auto;
+    font-style: italic;
+    color: #334155;
+    font-size: 1.1rem;
+}
+
+@media (max-width: 700px) {
+    .journey-title {
+        font-size: 2rem;
+    }
+    .timeline-item {
+        padding: 1.2rem 1rem 1.2rem 2.5rem;
+    }
+    .reflection-block {
+        padding: 1rem 0.7rem;
+    }
+}
 /* Reset and Base Styles */
 * {
     margin: 0;
@@ -101,6 +233,8 @@ nav .container {
 .logo {
     font-size: 1.5rem;
     font-weight: bold;
+    color: var(--white);
+    text-decoration: none;
 }
 
 .nav-links {
@@ -302,6 +436,14 @@ section h2 {
     flex-wrap: wrap;
 }
 
+.hero .contact-links {
+    margin-top: 2rem;
+}
+
+.contact-section .contact-links {
+    margin-bottom: 2rem;
+}
+
 .contact-link {
     display: inline-block;
     padding: 1rem 2rem;
@@ -323,6 +465,89 @@ footer {
     color: var(--white);
     text-align: center;
     padding: 2rem 0;
+}
+
+/* Journey Page Styles */
+.journey-section {
+    background: var(--light-bg);
+    padding: 4rem 0;
+}
+
+.journey-block {
+    background: var(--white);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    margin-bottom: 2.5rem;
+    padding: 2rem 2.5rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.journey-block h3 {
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.journey-block ul {
+    margin-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.code-block {
+    background: #222;
+    color: #f8f8f2;
+    border-radius: 6px;
+    padding: 1.2rem 1rem;
+    margin: 1.5rem 0;
+    overflow-x: auto;
+    font-size: 1rem;
+    font-family: 'Fira Mono', 'Consolas', 'Menlo', monospace;
+}
+
+.code-block code {
+    background: none;
+    color: inherit;
+    font-size: inherit;
+    font-family: inherit;
+}
+
+.gradient-text {
+    background: linear-gradient(90deg, #3498db, #e74c3c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+}
+.fade-in {
+    animation: fadeIn 1.2s ease;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+.shadowed {
+    box-shadow: 0 4px 24px rgba(44,62,80,0.08), 0 1.5px 6px rgba(52,152,219,0.08);
+}
+.lead-text {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #2c3e50;
+}
+.section-heading {
+    font-size: 2rem;
+    color: #3498db;
+    margin-bottom: 1rem;
+    text-align: left;
+}
+.custom-list {
+    list-style: disc inside;
+    margin-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+.highlight {
+    border: 2px solid #3498db;
+    background: #222;
 }
 
 /* Responsive Design */
